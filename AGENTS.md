@@ -8,6 +8,7 @@
 ## Tech stack
 
 - React v19
+- React Compiler v1 (`babel-plugin-react-compiler`, configured in `vite.config.ts`)
 - React Router v7
 - Redux Toolkit v2
 - MUI v7

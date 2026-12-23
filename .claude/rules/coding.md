@@ -62,6 +62,8 @@ t("main:home_page")
 ```
 
 - Prefer using existing code over creating new code when possible.
+- React Compiler memoizes components and hooks automatically. Don't add `useMemo`, `useCallback`, or `React.memo`.
+- If the compiler breaks a component, opt it out with `"use no memo"` as a last resort, with a comment explaining why.
 - Break long JSX props, type definitions, function calls, and object literals across multiple lines.
 - Prefer using `type` over `interface` when possible.
 - Mui `Dialog` with `maxWidth` above `sm` and have `fullWidth`, should be `fullScreen` on `sm` breakpoint and below.
